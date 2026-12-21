@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "timestamp": "2026-12-21T09:43:31Z",
+  "timestamp": "2026-12-21T19:28:18Z",
   "data": {
     "encabezado": "[Sala de estudio Biblioteca Central FCFM] [realia]. - Universidad de Chile",
     "total_salas": 10,
@@ -49,9 +49,9 @@
       },
       {
         "sala": "Sala estudio 1",
-        "disponible": true,
-        "estado_texto": "Ejemplar en Biblioteca (0 solicitudes)",
-        "ocupada_hasta": null,
+        "disponible": false,
+        "estado_texto": "En préstamo - vencido desde 21/12/2026 14:43:11 CLST (0 solicitudes)",
+        "ocupada_hasta": "14:43:11",
         "ubicacion_desplegada": "Colección Cubículos de Estudio ; CF20 Salas FCFM"
       },
       {
